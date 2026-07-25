@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Translation Tool</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1><i class="fa-solid fa-language"></i> Language Translator</h1>
+
+        <p class="subtitle">
+            Translate text into multiple languages instantly.
+        </p>
+
+        <textarea
+            id="inputText"
+            placeholder="Enter text here..."
+        ></textarea>
+
+        <div class="language-section">
+
+            <div class="select-box">
+                <label>From</label>
+
+                <select id="sourceLanguage"></select>
+
+            </div>
+
+            <button id="swapBtn">
+                <i class="fa-solid fa-right-left"></i>
+            </button>
+
+            <div class="select-box">
+                <label>To</label>
+
+                <select id="targetLanguage"></select>
+
+            </div>
+
+        </div>
+
+        <button id="translateBtn">
+            <i class="fa-solid fa-globe"></i>
+            Translate
+        </button>
+
+        <div class="loading" id="loading">
+            Translating...
+        </div>
+
+        <textarea
+            id="outputText"
+            placeholder="Translation will appear here..."
+            readonly
+        ></textarea>
+        <div class="buttons">
+
+            <button id="copyBtn">
+                <i class="fa-solid fa-copy"></i>
+                Copy
+            </button>
+
+            
+
+            <button id="clearBtn">
+                <i class="fa-solid fa-trash"></i>
+                Clear
+            </button>
+
+        </div>
+
+    
+
+</div>
+
+<script src="languages.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
